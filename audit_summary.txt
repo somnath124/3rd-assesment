@@ -1,0 +1,6 @@
+total_records: 5
+clean_records: 1
+duplicate_records: 1
+suspicious_records: 2
+rejected_records: 1
+employee_summary: {'E104': 1}
